@@ -1,0 +1,107 @@
+
+Md Sumon Mia
+Software Engineer (Backend)
+
+SUMMARY :  
+Dynamic and growth-driven software engineer with over 2 years of backend development using Go (Golang) and over 1 year of experience in manual and automation testing.Transitioned from QA to backend engineering, bringing a strong quality-first approach to service design and development. Currently focused on building scalable microservices using Go, gRPC, and RESTful APIs. Skilled in system design, performance optimization, and cross-team collaboration within microservice-based architectures. Passionate about backend technologies and committed to writing clean, maintainable, and efficient code.
+
+EXPERIENCES :  
+Software Engineer (Backend) , 09/2023 - Current,
+Techetron Ventures Ltd. - Dhaka , Bangladesh 
+Designed and developed scalable backend services using Go (Golang) following clean architecture principles.
+Built and maintained high-performance gRPC and RESTful APIs to support cross-service communication and external integrations.
+Implemented Kafka-based messaging for real-time data streaming and decoupled microservice communication, including both producers and consumers.
+Integrated PostgreSQL with Bun ORM to efficiently manage complex data models and queries.
+Implemented token and session based custom authentication service
+
+
+Software Quality Assurance Engineer , 7/2022 - 08/2023,
+Techetron Ventures Ltd. - Dhaka , Bangladesh 
+Developed and implemented test plans for software quality assurance. 
+Monitored all stages of the software development cycle from initial planning through post-release support. 
+Worked with Agile and Scrum methodologies to accomplish project milestones and meet demanding timelines. 
+Wrote and updated manual test cases for team use, maintaining optimal organization for maximum productivity. 
+Performed regression testing to verify that existing functionality was not affected by new changes or features. 
+Reported and tracked defects in bug tracking systems such as JIRA.
+Analyzed system requirements, user stories, and use cases to create test scenarios. 
+Created automated scripts to support functional testing of software applications. 
+Generated detailed reports documenting all aspects of the software testing process. 
+Implemented automated test frameworks based on industry standards such as Appium, Cypress , Playwright.
+
+
+CONTACTS : 
+
+Address : 33/ka Jagannathpur , 1229 Dhaka,  Bangladesh.
+
+Phone : +88 01790587636
+Email : miasumon.cse.jnu@gmail.com 
+Github : https://github.com/SumonMohammad
+Linkedin : www.linkedin.com/in/miasumon10
+
+
+SKILLS : 
+
+Go, JavaScript, python 
+Node.js , Express.js 
+FastApi , Langchain
+SQL & MongoDB 
+PostgreSQL (with Bun ORM)
+Linux , Mac & Windows Proficiency.
+Git , Docker, CI/CD Pipelines
+RESTful APIs,  gRPC , REST
+Kafka (Producer/Consumer)
+RabbitMQ (Message Queue)
+Microservices Architecture, gRPC Service Design
+Basic knowledge about Kubernetes
+Basic knowledge about AWS
+Loki , Grafana , Prometheus
+Bash and Shell scripting
+Both iOS & Android Automation with Appium 
+Automation with Cypress
+Web App Automation with playwright
+API automation with Postman & Rest Assured
+Test Automation Frameworks 
+Requirements Analysis & Test Planning
+Integration & Regression Testing 
+Functional Testing 
+Performance Testing 
+Manual Testing 
+Sanity & Smoke testing
+User Acceptance Testing 
+Jira (Bug/Task Management)
+Agile/Scrum Workflows
+
+
+
+
+EDUCATION : 
+B.Sc in CSE, 12/2019 
+Jagannath University - Dhaka
+HSC , Science , 05/2012 
+Cantonment Public School & College
+Mymensingh 
+SSC , Science , 05/2010 
+Hashil High School - Jamalpur. 
+
+
+
+REFERENCES : 
+
+Md Mamun-Ur-Rashid
+Senior iOS Developer at FENRIS group,
+Germany.
+Email : mmu.rashid@yahoo.com
+Phone : +49 17674564494
+Nizam Uddin Ahmed
+Consultant, The World Bank
+Former Head of Product & Market Development, Dhaka Stock Exchange 
+Email: nizam.u.ahmed@gmail.com
+Phone: 01713425802
+
+
+
+
+
+
+
+
